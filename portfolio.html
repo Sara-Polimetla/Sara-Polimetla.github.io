@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sara Evangeline Polimetla | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d1117;
+      color: #e6edf3;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 8px;
+      color: #58a6ff;
+    }
+
+    .tagline {
+      font-size: 1.1rem;
+      color: #8b949e;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #161b22;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #e6edf3;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #58a6ff;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 50px auto 40px;
+      padding: 20px;
+      background-color: #161b22;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(88, 166, 255, 0.15);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease-out;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    section h2 {
+      color: #58a6ff;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #30363d;
+      padding-bottom: 6px;
+      font-size: 1.5rem;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    .project {
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #8b949e;
+      border-top: 1px solid #30363d;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Sara Evangeline Polimetla</h1>
+    <p class="tagline">Software Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      Hi! I’m an Artificial Intelligence and Data Science student who loves exploring new technologies and building
+      smart, meaningful solutions. I adapt quickly, enjoy learning new things, and believe that great ideas come to life
+      through creativity and collaboration.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>Shri Vishnu Engineering College for Women</strong><br />B.Tech in Artificial Intelligence and Data
+        Science</li>
+      <li><strong>Narayana Junior College</strong><br />Board of Intermediate Education</li>
+      <li><strong>Viswabharati English Medium High School</strong><br />Board of Secondary Education</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>Java</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Bitcoin Price Prediction</h3>
+      <ul>
+        <li>Built a predictive model using historical Bitcoin data with feature engineering and regression models.</li>
+        <li>Designed interactive visualizations to analyze price trends and patterns.</li>
+        <li>Deployed as a real-time web application with automated data fetching.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>News Report</h3>
+      <ul>
+        <li>Developed a personalized news platform with user authentication and recommendation algorithms.</li>
+        <li>Created a full-stack system integrating user preference tracking.</li>
+        <li>Optimized backend queries to handle high-traffic loads efficiently.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>Hotel Management System</h3>
+      <ul>
+        <li>Designed a booking and management system with an admin interface and reporting features.</li>
+        <li>Integrated payment gateway for secure and seamless online transactions.</li>
+        <li>Added predictive analytics for forecasting occupancy rates.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:psaraevangeline7705@gmail.com">psaraevangeline7705@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/sara-evangeline-5a1175259/"
+        target="_blank">linkedin.com/in/sara-evangeline-5a1175259/</a></p>
+    <p>GitHub: <a href="https://github.com/Sara-Polimetla" target="_blank">github.com/Sara-Polimetla</a></p>
+    <p>Phone: +91-9392075089</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Sara Evangeline Polimetla. All rights reserved.
+  </footer>
+
+  <script>
+    // Smooth fade-in animation when scrolling
+    const sections = document.querySelectorAll("section");
+    const revealSection = () => {
+      const trigger = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < trigger) sec.classList.add("visible");
+      });
+    };
+    window.addEventListener("scroll", revealSection);
+    revealSection();
+  </script>
+</body>
+</html>
